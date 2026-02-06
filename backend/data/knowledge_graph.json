@@ -1,0 +1,327 @@
+{
+  "nodes": [
+    {
+      "id": "Warfarin",
+      "type": "Drug",
+      "class": "Anticoagulant",
+      "description": "Blood thinner used to prevent clots.",
+      "structure": "C19H16O4"
+    },
+    {
+      "id": "Aspirin",
+      "type": "Drug",
+      "class": "NSAID",
+      "description": "Pain reliever and blood thinner.",
+      "structure": "C9H8O4"
+    },
+    {
+      "id": "Ibuprofen",
+      "type": "Drug",
+      "class": "NSAID",
+      "description": "Common pain reliever.",
+      "structure": "C13H18O2"
+    },
+    {
+      "id": "Amoxicillin",
+      "type": "Drug",
+      "class": "Antibiotic",
+      "group": "Beta-Lactam",
+      "description": "Penicillin-type antibiotic.",
+      "structure": "C16H19N3O5S"
+    },
+    {
+      "id": "Clopidogrel",
+      "type": "Drug",
+      "class": "Antiplatelet",
+      "description": "Used to prevent heart attacks and strokes.",
+      "structure": "C16H16ClNO2S"
+    },
+    {
+      "id": "Simvastatin",
+      "type": "Drug",
+      "class": "Statin",
+      "description": "Used to lower cholesterol.",
+      "structure": "C25H38O5"
+    },
+    {
+      "id": "Metformin",
+      "type": "Drug",
+      "class": "Antidiabetic",
+      "description": "First-line medication for type 2 diabetes.",
+      "structure": "C4H11N5"
+    },
+    {
+      "id": "Sildenafil",
+      "type": "Drug",
+      "class": "PDE5 Inhibitor",
+      "description": "Used for erectile dysfunction (Viagra).",
+      "structure": "C22H30N6O4S"
+    },
+    {
+      "id": "Nitroglycerin",
+      "type": "Drug",
+      "class": "Nitrate",
+      "description": "Used for chest pain (angina).",
+      "structure": "C3H5N3O9"
+    },
+    {
+      "id": "Propranolol",
+      "type": "Drug",
+      "class": "Beta-Blocker",
+      "description": "Used for hypertension and anxiety.",
+      "structure": "C16H21NO2"
+    },
+    {
+      "id": "Grapefruit Juice",
+      "type": "Food",
+      "class": "Dietary",
+      "description": "Potent CYP3A4 inhibitor."
+    },
+    {
+      "id": "Spinach",
+      "type": "Food",
+      "class": "Dietary",
+      "description": "High in Vitamin K."
+    },
+    {
+      "id": "Alcohol",
+      "type": "Food",
+      "class": "Dietary",
+      "description": "CNS depressant."
+    },
+    {
+      "id": "Dairy",
+      "type": "Food",
+      "class": "Dietary",
+      "description": "Calcium-rich foods."
+    },
+    {
+      "id": "Asthma",
+      "type": "Disease",
+      "class": "Respiratory",
+      "description": "Chronic respiratory condition."
+    },
+    {
+      "id": "Peptic Ulcer",
+      "type": "Disease",
+      "class": "Gastrointestinal",
+      "description": "Stomach lining sores."
+    },
+    {
+      "id": "Hypertension",
+      "type": "Disease",
+      "class": "Cardiovascular",
+      "description": "High blood pressure."
+    },
+    {
+      "id": "Liver Disease",
+      "type": "Disease",
+      "class": "Hepatic",
+      "description": "Hepatic dysfunction."
+    },
+    {
+      "id": "Kidney Disease",
+      "type": "Disease",
+      "class": "Renal",
+      "description": "Renal dysfunction."
+    },
+    {
+      "id": "Bleeding Disorder",
+      "type": "Disease",
+      "class": "Hematologic",
+      "description": "Impaired blood clotting."
+    },
+    {
+      "id": "CYP3A4",
+      "type": "Enzyme",
+      "class": "Cytochrome P450",
+      "description": "Major metabolizing enzyme."
+    },
+    {
+      "id": "CYP2C9",
+      "type": "Enzyme",
+      "class": "Cytochrome P450",
+      "description": "Metabolizes Warfarin."
+    },
+    {
+      "id": "CYP2C19",
+      "type": "Enzyme",
+      "class": "Cytochrome P450",
+      "description": "Metabolizes Clopidogrel."
+    },
+    {
+      "id": "Penicillin Allergy",
+      "type": "Allergy",
+      "class": "Beta-Lactam",
+      "description": "Allergy to beta-lactam antibiotics."
+    },
+    {
+      "id": "Sulfa Allergy",
+      "type": "Allergy",
+      "class": "Sulfonamide",
+      "description": "Allergy to sulfa drugs."
+    },
+    {
+      "id": "NSAID Allergy",
+      "type": "Allergy",
+      "class": "NSAID",
+      "description": "Hypersensitivity to NSAIDs."
+    }
+  ],
+  "edges": [
+    {
+      "source": "Warfarin",
+      "target": "CYP2C9",
+      "relation": "substrate_of",
+      "weight": 1.0,
+      "layer": "Drug"
+    },
+    {
+      "source": "CYP2C9",
+      "target": "Warfarin",
+      "relation": "metabolizes",
+      "weight": 1.0,
+      "layer": "Drug"
+    },
+    {
+      "source": "Spinach",
+      "target": "Warfarin",
+      "relation": "decreases_efficacy",
+      "mechanism": "Vitamin K antagonism",
+      "layer": "Food",
+      "weight": 0.9
+    },
+    {
+      "source": "Warfarin",
+      "target": "Bleeding Disorder",
+      "relation": "contraindicated_in",
+      "mechanism": "Increases bleeding frequency",
+      "layer": "Disease",
+      "weight": 1.0
+    },
+    {
+      "source": "Simvastatin",
+      "target": "CYP3A4",
+      "relation": "substrate_of",
+      "weight": 1.0,
+      "layer": "Drug"
+    },
+    {
+      "source": "Grapefruit Juice",
+      "target": "CYP3A4",
+      "relation": "inhibits",
+      "layer": "Food",
+      "weight": 0.9
+    },
+    {
+      "source": "Simvastatin",
+      "target": "Liver Disease",
+      "relation": "contraindicated_in",
+      "mechanism": "Hepatotoxicity risk",
+      "layer": "Disease",
+      "weight": 0.8
+    },
+    {
+      "source": "Aspirin",
+      "target": "Peptic Ulcer",
+      "relation": "contraindicated_in",
+      "mechanism": "Increases bleeding risk",
+      "layer": "Disease",
+      "weight": 1.0
+    },
+    {
+      "source": "Ibuprofen",
+      "target": "Peptic Ulcer",
+      "relation": "contraindicated_in",
+      "mechanism": "Increases bleeding risk",
+      "layer": "Disease",
+      "weight": 1.0
+    },
+    {
+      "source": "Aspirin",
+      "target": "NSAID Allergy",
+      "relation": "triggers",
+      "mechanism": "Immunological reaction",
+      "layer": "Allergy",
+      "weight": 1.0
+    },
+    {
+      "source": "Ibuprofen",
+      "target": "NSAID Allergy",
+      "relation": "triggers",
+      "mechanism": "Immunological reaction",
+      "layer": "Allergy",
+      "weight": 1.0
+    },
+    {
+      "source": "Propranolol",
+      "target": "Asthma",
+      "relation": "contraindicated_in",
+      "mechanism": "Bronchoconstriction",
+      "layer": "Disease",
+      "weight": 1.0
+    },
+    {
+      "source": "Alcohol",
+      "target": "Liver Disease",
+      "relation": "contraindicated_in",
+      "mechanism": "Hepatotoxicity",
+      "layer": "Food",
+      "weight": 1.0
+    },
+    {
+      "source": "Alcohol",
+      "target": "Metformin",
+      "relation": "increases_risk",
+      "mechanism": "Lactic Acidosis risk",
+      "layer": "Food",
+      "weight": 0.7
+    },
+    {
+      "source": "Sildenafil",
+      "target": "Nitroglycerin",
+      "relation": "major_interaction",
+      "mechanism": "Severe Hypotension",
+      "layer": "Drug",
+      "weight": 1.0
+    },
+    {
+      "source": "Nitroglycerin",
+      "target": "Sildenafil",
+      "relation": "major_interaction",
+      "mechanism": "Severe Hypotension",
+      "layer": "Drug",
+      "weight": 1.0
+    },
+    {
+      "source": "Amoxicillin",
+      "target": "Penicillin Allergy",
+      "relation": "triggers",
+      "mechanism": "Beta-lactam cross-reactivity",
+      "layer": "Allergy",
+      "weight": 1.0
+    },
+    {
+      "source": "Clopidogrel",
+      "target": "CYP2C19",
+      "relation": "substrate_of",
+      "weight": 1.0,
+      "layer": "Drug"
+    },
+    {
+      "source": "Omeprazole",
+      "target": "CYP2C19",
+      "relation": "inhibits",
+      "weight": 0.8,
+      "layer": "Drug"
+    },
+    {
+      "source": "Omeprazole",
+      "target": "Clopidogrel",
+      "relation": "decreases_efficacy",
+      "mechanism": "Prevents prodrug activation",
+      "layer": "Drug",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,2009 @@
+{
+    "ABHA001": {
+        "id": "ABHA001",
+        "name": "Rajesh Kumar",
+        "age": 58,
+        "gender": "Male",
+        "chronic_conditions": [
+            {
+                "condition": "Type 2 Diabetes Mellitus",
+                "diagnosed_date": "2020-03-15",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "E11.9"
+            },
+            {
+                "condition": "Atrial Fibrillation",
+                "diagnosed_date": "2023-06-10",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "I48.91"
+            }
+        ],
+        "allergies": [
+            {
+                "allergen": "Penicillin",
+                "reaction": "Severe rash",
+                "severity": "High"
+            },
+            {
+                "allergen": "Sulfa drugs",
+                "reaction": "Hives",
+                "severity": "Moderate"
+            }
+        ],
+        "hospital_history": [
+            {
+                "hospital": "Apollo Hospital, Delhi",
+                "visit_date": "2025-06-15",
+                "diagnosis": "Atrial Fibrillation - Initial diagnosis and management",
+                "treatment": "Anticoagulation therapy initiated, ECG monitoring",
+                "medications_prescribed": [
+                    "Warfarin 5mg OD",
+                    "Metformin 500mg BD"
+                ],
+                "doctor": "Dr. Anil Sharma (Cardiologist)",
+                "discharge_summary": "Patient stable, INR target 2-3, follow-up in 2 weeks"
+            },
+            {
+                "hospital": "Max Super Speciality Hospital, Delhi",
+                "visit_date": "2024-11-20",
+                "diagnosis": "Uncontrolled Type 2 Diabetes",
+                "treatment": "Diabetes management, dietary counseling",
+                "medications_prescribed": [
+                    "Metformin 500mg BD",
+                    "Glimepiride 2mg OD"
+                ],
+                "doctor": "Dr. Priya Mehta (Endocrinologist)",
+                "discharge_summary": "HbA1c 8.5%, advised lifestyle modifications"
+            },
+            {
+                "hospital": "Fortis Hospital, Delhi",
+                "visit_date": "2023-02-10",
+                "diagnosis": "Annual health checkup",
+                "treatment": "Routine screening, blood work",
+                "medications_prescribed": [
+                    "Metformin 500mg BD"
+                ],
+                "doctor": "Dr. Rajesh Gupta (General Physician)",
+                "discharge_summary": "Overall health satisfactory, continue current medications"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-11-20",
+                "hospital": "Apollo Diagnostics",
+                "tests": {
+                    "HbA1c": {
+                        "value": "7.2%",
+                        "normal_range": "4.0-5.6%",
+                        "status": "High"
+                    },
+                    "Fasting Blood Sugar": {
+                        "value": "145 mg/dL",
+                        "normal_range": "70-100 mg/dL",
+                        "status": "High"
+                    },
+                    "INR": {
+                        "value": "2.3",
+                        "normal_range": "2.0-3.0",
+                        "status": "Normal"
+                    },
+                    "Total Cholesterol": {
+                        "value": "210 mg/dL",
+                        "normal_range": "<200 mg/dL",
+                        "status": "Borderline High"
+                    },
+                    "LDL": {
+                        "value": "135 mg/dL",
+                        "normal_range": "<100 mg/dL",
+                        "status": "High"
+                    },
+                    "HDL": {
+                        "value": "42 mg/dL",
+                        "normal_range": ">40 mg/dL",
+                        "status": "Normal"
+                    },
+                    "Triglycerides": {
+                        "value": "165 mg/dL",
+                        "normal_range": "<150 mg/dL",
+                        "status": "Borderline High"
+                    },
+                    "Creatinine": {
+                        "value": "1.1 mg/dL",
+                        "normal_range": "0.7-1.3 mg/dL",
+                        "status": "Normal"
+                    }
+                }
+            },
+            {
+                "test_date": "2025-06-10",
+                "hospital": "Max Lab",
+                "tests": {
+                    "HbA1c": {
+                        "value": "7.8%",
+                        "normal_range": "4.0-5.6%",
+                        "status": "High"
+                    },
+                    "Fasting Blood Sugar": {
+                        "value": "158 mg/dL",
+                        "normal_range": "70-100 mg/dL",
+                        "status": "High"
+                    },
+                    "INR": {
+                        "value": "2.1",
+                        "normal_range": "2.0-3.0",
+                        "status": "Normal"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "Type 2 Diabetes (Father, diagnosed at age 52)",
+            "Coronary Artery Disease (Mother, diagnosed at age 60)",
+            "Hypertension (Both parents)"
+        ],
+        "lifestyle": {
+            "smoking": "Former smoker (quit 2018, 20 pack-years)",
+            "alcohol": "Occasional (1-2 drinks per week)",
+            "exercise": "Walking 30 minutes daily, 5 days a week",
+            "diet": "Diabetic diet, low sodium",
+            "occupation": "Retired government officer",
+            "stress_level": "Moderate"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-11-20",
+                "blood_pressure": "138/88 mmHg",
+                "heart_rate": "76 bpm",
+                "weight": "78 kg",
+                "bmi": "26.8",
+                "temperature": "98.4\u00b0F"
+            }
+        ],
+        "medication_history": [
+            {
+                "medicine": "Warfarin",
+                "dosage": "5mg",
+                "frequency": "Once daily",
+                "start_date": "2025-06-15",
+                "status": "active"
+            },
+            {
+                "medicine": "Metformin",
+                "dosage": "500mg",
+                "frequency": "Twice daily",
+                "start_date": "2025-01-10",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA002": {
+        "id": "ABHA002",
+        "name": "Priya Sharma",
+        "age": 42,
+        "gender": "Female",
+        "chronic_conditions": [
+            {
+                "condition": "Essential Hypertension",
+                "diagnosed_date": "2022-03-20",
+                "severity": "Mild",
+                "controlled": true,
+                "icd_code": "I10"
+            },
+            {
+                "condition": "Hyperlipidemia",
+                "diagnosed_date": "2022-03-20",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "E78.5"
+            }
+        ],
+        "allergies": [
+            {
+                "allergen": "Shellfish",
+                "reaction": "Anaphylaxis",
+                "severity": "Severe"
+            }
+        ],
+        "hospital_history": [
+            {
+                "hospital": "Fortis Hospital, Mumbai",
+                "visit_date": "2025-03-20",
+                "diagnosis": "Hypertension follow-up, medication adjustment",
+                "treatment": "Blood pressure monitoring, lifestyle counseling",
+                "medications_prescribed": [
+                    "Lisinopril 10mg OD",
+                    "Atorvastatin 20mg OD"
+                ],
+                "doctor": "Dr. Kavita Desai (Cardiologist)",
+                "discharge_summary": "BP well controlled at 128/82, continue current regimen"
+            },
+            {
+                "hospital": "Lilavati Hospital, Mumbai",
+                "visit_date": "2024-09-15",
+                "diagnosis": "Routine cardiac evaluation",
+                "treatment": "ECG, stress test, lipid profile",
+                "medications_prescribed": [
+                    "Lisinopril 10mg OD",
+                    "Atorvastatin 20mg OD"
+                ],
+                "doctor": "Dr. Ramesh Patel (Cardiologist)",
+                "discharge_summary": "Cardiac function normal, no signs of CAD"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-10-15",
+                "hospital": "Suburban Diagnostics",
+                "tests": {
+                    "Total Cholesterol": {
+                        "value": "185 mg/dL",
+                        "normal_range": "<200 mg/dL",
+                        "status": "Normal"
+                    },
+                    "LDL": {
+                        "value": "105 mg/dL",
+                        "normal_range": "<100 mg/dL",
+                        "status": "Borderline High"
+                    },
+                    "HDL": {
+                        "value": "58 mg/dL",
+                        "normal_range": ">40 mg/dL",
+                        "status": "Normal"
+                    },
+                    "Triglycerides": {
+                        "value": "110 mg/dL",
+                        "normal_range": "<150 mg/dL",
+                        "status": "Normal"
+                    },
+                    "Fasting Blood Sugar": {
+                        "value": "92 mg/dL",
+                        "normal_range": "70-100 mg/dL",
+                        "status": "Normal"
+                    },
+                    "Creatinine": {
+                        "value": "0.9 mg/dL",
+                        "normal_range": "0.6-1.2 mg/dL",
+                        "status": "Normal"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "Hypertension (Father)",
+            "Stroke (Maternal grandmother, age 68)"
+        ],
+        "lifestyle": {
+            "smoking": "Never",
+            "alcohol": "None",
+            "exercise": "Yoga 4 times per week, jogging 3 times per week",
+            "diet": "Mediterranean diet, low salt",
+            "occupation": "Software Engineer",
+            "stress_level": "Moderate to High (work-related)"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-10-15",
+                "blood_pressure": "128/82 mmHg",
+                "heart_rate": "68 bpm",
+                "weight": "62 kg",
+                "bmi": "22.4",
+                "temperature": "98.2\u00b0F"
+            }
+        ],
+        "medication_history": [
+            {
+                "medicine": "Lisinopril",
+                "dosage": "10mg",
+                "frequency": "Once daily",
+                "start_date": "2025-03-20",
+                "status": "active"
+            },
+            {
+                "medicine": "Atorvastatin",
+                "dosage": "20mg",
+                "frequency": "Once daily",
+                "start_date": "2025-03-20",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA003": {
+        "id": "ABHA003",
+        "name": "Mohammed Ali",
+        "age": 35,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Ibuprofen",
+                "dosage": "400mg",
+                "frequency": "As needed",
+                "start_date": "2025-12-01",
+                "status": "completed"
+            }
+        ],
+        "chronic_conditions": [],
+        "allergies": [],
+        "hospital_history": [
+            {
+                "hospital": "AIIMS, Delhi",
+                "visit_date": "2025-12-01",
+                "diagnosis": "Acute lower back pain - Muscle strain",
+                "treatment": "NSAIDs, physical therapy referral",
+                "medications_prescribed": [
+                    "Ibuprofen 400mg PRN"
+                ],
+                "doctor": "Dr. Suresh Kumar (Orthopedic)",
+                "discharge_summary": "Muscle strain from gym injury, advised rest and physiotherapy"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-11-15",
+                "hospital": "Lal Path Labs",
+                "tests": {
+                    "Complete Blood Count": {
+                        "value": "Normal",
+                        "normal_range": "Normal",
+                        "status": "Normal"
+                    },
+                    "Fasting Blood Sugar": {
+                        "value": "88 mg/dL",
+                        "normal_range": "70-100 mg/dL",
+                        "status": "Normal"
+                    },
+                    "Creatinine": {
+                        "value": "1.0 mg/dL",
+                        "normal_range": "0.7-1.3 mg/dL",
+                        "status": "Normal"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "No significant family history"
+        ],
+        "lifestyle": {
+            "smoking": "Never",
+            "alcohol": "Social drinker (occasional)",
+            "exercise": "Gym 5 times per week, weight training",
+            "diet": "High protein, balanced diet",
+            "occupation": "Fitness Trainer",
+            "stress_level": "Low"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-12-01",
+                "blood_pressure": "118/75 mmHg",
+                "heart_rate": "62 bpm",
+                "weight": "75 kg",
+                "bmi": "23.1",
+                "temperature": "98.6\u00b0F"
+            }
+        ]
+    },
+    "ABHA004": {
+        "id": "ABHA004",
+        "name": "Krishna Reddy",
+        "age": 81,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Naproxen",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-18",
+                "status": "active"
+            },
+            {
+                "medicine": "Atorvastatin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-11-05",
+                "status": "active"
+            },
+            {
+                "medicine": "Bisoprolol",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-09-04",
+                "status": "active"
+            }
+        ],
+        "chronic_conditions": [
+            {
+                "condition": "Osteoarthritis",
+                "diagnosed_date": "2018-10-18",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "M19.90"
+            },
+            {
+                "condition": "Coronary Artery Disease",
+                "diagnosed_date": "2020-11-05",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "I25.10"
+            }
+        ],
+        "allergies": [
+            {
+                "allergen": "Aspirin",
+                "reaction": "Gastric bleeding",
+                "severity": "High"
+            }
+        ],
+        "hospital_history": [
+            {
+                "hospital": "Yashoda Hospital, Hyderabad",
+                "visit_date": "2025-10-18",
+                "diagnosis": "Osteoarthritis flare-up, knee pain",
+                "treatment": "Intra-articular corticosteroid injection",
+                "medications_prescribed": [
+                    "Naproxen 500mg BD",
+                    "Atorvastatin 20mg OD"
+                ],
+                "doctor": "Dr. Venkat Rao (Rheumatologist)",
+                "discharge_summary": "Pain improved post-injection, continue NSAIDs"
+            },
+            {
+                "hospital": "Care Hospital, Hyderabad",
+                "visit_date": "2024-11-05",
+                "diagnosis": "Stable angina, cardiac evaluation",
+                "treatment": "Angiography, medical management",
+                "medications_prescribed": [
+                    "Bisoprolol 5mg OD",
+                    "Atorvastatin 20mg OD",
+                    "Clopidogrel 75mg OD"
+                ],
+                "doctor": "Dr. Ramesh Reddy (Cardiologist)",
+                "discharge_summary": "70% LAD stenosis, opted for medical management"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-09-10",
+                "hospital": "Vijaya Diagnostics",
+                "tests": {
+                    "Total Cholesterol": {
+                        "value": "178 mg/dL",
+                        "normal_range": "<200 mg/dL",
+                        "status": "Normal"
+                    },
+                    "LDL": {
+                        "value": "95 mg/dL",
+                        "normal_range": "<100 mg/dL",
+                        "status": "Normal"
+                    },
+                    "Troponin I": {
+                        "value": "Negative",
+                        "normal_range": "Negative",
+                        "status": "Normal"
+                    },
+                    "Creatinine": {
+                        "value": "1.3 mg/dL",
+                        "normal_range": "0.7-1.3 mg/dL",
+                        "status": "Normal"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "Coronary Artery Disease (Father, died at age 65)",
+            "Arthritis (Mother)"
+        ],
+        "lifestyle": {
+            "smoking": "Never",
+            "alcohol": "None",
+            "exercise": "Light walking 20 minutes daily",
+            "diet": "Low fat, low salt",
+            "occupation": "Retired teacher",
+            "stress_level": "Low"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-09-10",
+                "blood_pressure": "135/85 mmHg",
+                "heart_rate": "72 bpm",
+                "weight": "68 kg",
+                "bmi": "24.2",
+                "temperature": "98.4\u00b0F"
+            }
+        ]
+    },
+    "ABHA005": {
+        "id": "ABHA005",
+        "name": "Riya Kumar",
+        "age": 18,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Escitalopram",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-02-01",
+                "status": "active"
+            },
+            {
+                "medicine": "Alprazolam",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-06",
+                "status": "active"
+            }
+        ],
+        "chronic_conditions": [
+            {
+                "condition": "Generalized Anxiety Disorder",
+                "diagnosed_date": "2024-02-01",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "F41.1"
+            },
+            {
+                "condition": "Major Depressive Disorder",
+                "diagnosed_date": "2024-02-01",
+                "severity": "Mild to Moderate",
+                "controlled": true,
+                "icd_code": "F32.1"
+            }
+        ],
+        "allergies": [],
+        "hospital_history": [
+            {
+                "hospital": "Nimhans, Bangalore",
+                "visit_date": "2025-02-01",
+                "diagnosis": "Anxiety and depression - Follow-up",
+                "treatment": "Cognitive behavioral therapy, medication review",
+                "medications_prescribed": [
+                    "Escitalopram 10mg OD",
+                    "Alprazolam 0.5mg PRN"
+                ],
+                "doctor": "Dr. Anjali Mehta (Psychiatrist)",
+                "discharge_summary": "Symptoms improving, continue therapy and medications"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-01-20",
+                "hospital": "Metropolis Healthcare",
+                "tests": {
+                    "Thyroid Profile": {
+                        "value": "Normal",
+                        "normal_range": "Normal",
+                        "status": "Normal"
+                    },
+                    "Vitamin D": {
+                        "value": "18 ng/mL",
+                        "normal_range": "30-100 ng/mL",
+                        "status": "Low"
+                    },
+                    "Vitamin B12": {
+                        "value": "245 pg/mL",
+                        "normal_range": "200-900 pg/mL",
+                        "status": "Normal"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "Depression (Mother)",
+            "Anxiety disorder (Sister)"
+        ],
+        "lifestyle": {
+            "smoking": "Never",
+            "alcohol": "None",
+            "exercise": "Irregular, trying to establish routine",
+            "diet": "Irregular eating patterns",
+            "occupation": "College student",
+            "stress_level": "High (academic pressure)"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-01-20",
+                "blood_pressure": "115/72 mmHg",
+                "heart_rate": "78 bpm",
+                "weight": "52 kg",
+                "bmi": "19.8",
+                "temperature": "98.6\u00b0F"
+            }
+        ]
+    },
+    "ABHA006": {
+        "id": "ABHA006",
+        "name": "Riya Khan",
+        "age": 21,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Ibuprofen",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-21",
+                "status": "active"
+            },
+            {
+                "medicine": "Ciprofloxacin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-28",
+                "status": "active"
+            },
+            {
+                "medicine": "Amoxicillin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-05-12",
+                "status": "active"
+            }
+        ],
+        "chronic_conditions": [
+            {
+                "condition": "Recurrent Urinary Tract Infections",
+                "diagnosed_date": "2024-06-21",
+                "severity": "Mild",
+                "controlled": true,
+                "icd_code": "N39.0"
+            }
+        ],
+        "allergies": [
+            {
+                "allergen": "Ciprofloxacin",
+                "reaction": "Tendonitis",
+                "severity": "Moderate"
+            }
+        ],
+        "hospital_history": [
+            {
+                "hospital": "Kokilaben Hospital, Mumbai",
+                "visit_date": "2025-12-28",
+                "diagnosis": "Acute cystitis (UTI)",
+                "treatment": "Antibiotics, increased hydration",
+                "medications_prescribed": [
+                    "Amoxicillin 500mg TDS x 7 days"
+                ],
+                "doctor": "Dr. Sneha Joshi (Urologist)",
+                "discharge_summary": "UTI resolved, advised cranberry supplements for prevention"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-12-28",
+                "hospital": "SRL Diagnostics",
+                "tests": {
+                    "Urine Culture": {
+                        "value": "E. coli >100,000 CFU/mL",
+                        "normal_range": "<10,000 CFU/mL",
+                        "status": "Positive"
+                    },
+                    "Complete Blood Count": {
+                        "value": "Normal",
+                        "normal_range": "Normal",
+                        "status": "Normal"
+                    },
+                    "Creatinine": {
+                        "value": "0.8 mg/dL",
+                        "normal_range": "0.6-1.2 mg/dL",
+                        "status": "Normal"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "No significant family history"
+        ],
+        "lifestyle": {
+            "smoking": "Never",
+            "alcohol": "Social drinker",
+            "exercise": "Dance classes 3 times per week",
+            "diet": "Balanced diet",
+            "occupation": "Marketing Executive",
+            "stress_level": "Moderate"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-12-28",
+                "blood_pressure": "120/78 mmHg",
+                "heart_rate": "74 bpm",
+                "weight": "58 kg",
+                "bmi": "21.5",
+                "temperature": "99.2\u00b0F"
+            }
+        ]
+    },
+    "ABHA007": {
+        "id": "ABHA007",
+        "name": "Diya Shah",
+        "age": 28,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Celecoxib",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-13",
+                "status": "active"
+            }
+        ],
+        "chronic_conditions": [
+            {
+                "condition": "Gastroesophageal Reflux Disease (GERD)",
+                "diagnosed_date": "2024-06-13",
+                "severity": "Mild",
+                "controlled": true,
+                "icd_code": "K21.9"
+            }
+        ],
+        "allergies": [],
+        "hospital_history": [
+            {
+                "hospital": "Breach Candy Hospital, Mumbai",
+                "visit_date": "2025-06-13",
+                "diagnosis": "GERD with esophagitis",
+                "treatment": "PPI therapy, lifestyle modifications",
+                "medications_prescribed": [
+                    "Celecoxib 200mg BD"
+                ],
+                "doctor": "Dr. Vikram Shah (Gastroenterologist)",
+                "discharge_summary": "Endoscopy showed mild esophagitis, continue PPI"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-06-10",
+                "hospital": "Thyrocare",
+                "tests": {
+                    "H. pylori Test": {
+                        "value": "Negative",
+                        "normal_range": "Negative",
+                        "status": "Normal"
+                    },
+                    "Complete Blood Count": {
+                        "value": "Normal",
+                        "normal_range": "Normal",
+                        "status": "Normal"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "GERD (Father)"
+        ],
+        "lifestyle": {
+            "smoking": "Never",
+            "alcohol": "Occasional wine",
+            "exercise": "Pilates 2 times per week",
+            "diet": "Avoiding spicy foods, caffeine",
+            "occupation": "Graphic Designer",
+            "stress_level": "Moderate"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-06-10",
+                "blood_pressure": "118/74 mmHg",
+                "heart_rate": "70 bpm",
+                "weight": "55 kg",
+                "bmi": "20.8",
+                "temperature": "98.6\u00b0F"
+            }
+        ]
+    },
+    "ABHA008": {
+        "id": "ABHA008",
+        "name": "Kiara Patel",
+        "age": 61,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Insulin Glargine",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-08",
+                "status": "active"
+            },
+            {
+                "medicine": "Montelukast",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-18",
+                "status": "active"
+            },
+            {
+                "medicine": "Albuterol",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-02",
+                "status": "active"
+            }
+        ],
+        "chronic_conditions": [
+            {
+                "condition": "Type 1 Diabetes Mellitus",
+                "diagnosed_date": "1985-07-08",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "E10.9"
+            },
+            {
+                "condition": "Bronchial Asthma",
+                "diagnosed_date": "1990-08-18",
+                "severity": "Mild",
+                "controlled": true,
+                "icd_code": "J45.909"
+            }
+        ],
+        "allergies": [
+            {
+                "allergen": "Pollen",
+                "reaction": "Asthma exacerbation",
+                "severity": "Moderate"
+            }
+        ],
+        "hospital_history": [
+            {
+                "hospital": "Sterling Hospital, Ahmedabad",
+                "visit_date": "2025-07-08",
+                "diagnosis": "Diabetes follow-up, insulin adjustment",
+                "treatment": "Insulin dose optimization, diabetes education",
+                "medications_prescribed": [
+                    "Insulin Glargine 24 units OD",
+                    "Montelukast 10mg OD",
+                    "Albuterol inhaler PRN"
+                ],
+                "doctor": "Dr. Kiran Patel (Endocrinologist)",
+                "discharge_summary": "HbA1c 7.1%, well controlled, continue current regimen"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-07-05",
+                "hospital": "Neuberg Diagnostics",
+                "tests": {
+                    "HbA1c": {
+                        "value": "7.1%",
+                        "normal_range": "4.0-5.6%",
+                        "status": "High"
+                    },
+                    "Fasting Blood Sugar": {
+                        "value": "135 mg/dL",
+                        "normal_range": "70-100 mg/dL",
+                        "status": "High"
+                    },
+                    "Microalbumin/Creatinine Ratio": {
+                        "value": "25 mg/g",
+                        "normal_range": "<30 mg/g",
+                        "status": "Normal"
+                    },
+                    "Pulmonary Function Test": {
+                        "value": "FEV1 78% predicted",
+                        "normal_range": ">80%",
+                        "status": "Borderline"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "Type 1 Diabetes (Sister)",
+            "Asthma (Mother)"
+        ],
+        "lifestyle": {
+            "smoking": "Never",
+            "alcohol": "None",
+            "exercise": "Walking 30 minutes daily",
+            "diet": "Diabetic diet, carb counting",
+            "occupation": "Retired school principal",
+            "stress_level": "Low"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-07-05",
+                "blood_pressure": "132/84 mmHg",
+                "heart_rate": "76 bpm",
+                "weight": "65 kg",
+                "bmi": "25.2",
+                "temperature": "98.4\u00b0F"
+            }
+        ]
+    },
+    "ABHA009": {
+        "id": "ABHA009",
+        "name": "Om Shah",
+        "age": 54,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Omeprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-11-13",
+                "status": "active"
+            },
+            {
+                "medicine": "Pantoprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-16",
+                "status": "active"
+            },
+            {
+                "medicine": "Warfarin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-14",
+                "status": "active"
+            },
+            {
+                "medicine": "Losartan",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-09-09",
+                "status": "active"
+            },
+            {
+                "medicine": "Hydrochlorothiazide",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-27",
+                "status": "active"
+            }
+        ],
+        "chronic_conditions": [
+            {
+                "condition": "Essential Hypertension",
+                "diagnosed_date": "2020-09-09",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "I10"
+            },
+            {
+                "condition": "Gastroesophageal Reflux Disease",
+                "diagnosed_date": "2022-11-13",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "K21.9"
+            },
+            {
+                "condition": "Atrial Fibrillation",
+                "diagnosed_date": "2023-06-14",
+                "severity": "Moderate",
+                "controlled": true,
+                "icd_code": "I48.91"
+            }
+        ],
+        "allergies": [],
+        "hospital_history": [
+            {
+                "hospital": "Jaslok Hospital, Mumbai",
+                "visit_date": "2025-11-13",
+                "diagnosis": "GERD management, medication review",
+                "treatment": "PPI therapy, dietary counseling",
+                "medications_prescribed": [
+                    "Omeprazole 20mg OD",
+                    "Pantoprazole 40mg OD",
+                    "Warfarin 5mg OD",
+                    "Losartan 50mg OD"
+                ],
+                "doctor": "Dr. Mehta (Gastroenterologist)",
+                "discharge_summary": "GERD symptoms controlled, continue medications"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-10-20",
+                "hospital": "Dr. Lal PathLabs",
+                "tests": {
+                    "INR": {
+                        "value": "2.4",
+                        "normal_range": "2.0-3.0",
+                        "status": "Normal"
+                    },
+                    "Blood Pressure": {
+                        "value": "138/86 mmHg",
+                        "normal_range": "<140/90",
+                        "status": "Borderline"
+                    },
+                    "Creatinine": {
+                        "value": "1.2 mg/dL",
+                        "normal_range": "0.7-1.3 mg/dL",
+                        "status": "Normal"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "Hypertension (Father)",
+            "Heart disease (Paternal grandfather)"
+        ],
+        "lifestyle": {
+            "smoking": "Former smoker (quit 2015)",
+            "alcohol": "None",
+            "exercise": "Walking 20 minutes daily",
+            "diet": "Low salt, avoiding trigger foods",
+            "occupation": "Business owner",
+            "stress_level": "High"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-10-20",
+                "blood_pressure": "138/86 mmHg",
+                "heart_rate": "74 bpm",
+                "weight": "82 kg",
+                "bmi": "27.5",
+                "temperature": "98.6\u00b0F"
+            }
+        ]
+    },
+    "ABHA010": {
+        "id": "ABHA010",
+        "name": "Fatima Kumar",
+        "age": 24,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Azithromycin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-03-13",
+                "status": "active"
+            }
+        ],
+        "chronic_conditions": [],
+        "allergies": [],
+        "hospital_history": [
+            {
+                "hospital": "Manipal Hospital, Bangalore",
+                "visit_date": "2025-03-13",
+                "diagnosis": "Acute bronchitis",
+                "treatment": "Antibiotics, bronchodilators",
+                "medications_prescribed": [
+                    "Azithromycin 500mg OD x 5 days"
+                ],
+                "doctor": "Dr. Sunita Rao (Pulmonologist)",
+                "discharge_summary": "Bronchitis resolved, no complications"
+            }
+        ],
+        "lab_tests": [
+            {
+                "test_date": "2025-03-12",
+                "hospital": "Healthians",
+                "tests": {
+                    "Complete Blood Count": {
+                        "value": "WBC 11,500/\u03bcL",
+                        "normal_range": "4,000-11,000/\u03bcL",
+                        "status": "Borderline High"
+                    },
+                    "Chest X-ray": {
+                        "value": "Mild bronchial wall thickening",
+                        "normal_range": "Clear",
+                        "status": "Abnormal"
+                    },
+                    "C-Reactive Protein": {
+                        "value": "12 mg/L",
+                        "normal_range": "<10 mg/L",
+                        "status": "High"
+                    }
+                }
+            }
+        ],
+        "family_history": [
+            "No significant family history"
+        ],
+        "lifestyle": {
+            "smoking": "Never",
+            "alcohol": "None",
+            "exercise": "Running 3 times per week",
+            "diet": "Vegetarian, balanced",
+            "occupation": "Software Developer",
+            "stress_level": "Moderate"
+        },
+        "vital_signs_history": [
+            {
+                "date": "2025-03-12",
+                "blood_pressure": "118/76 mmHg",
+                "heart_rate": "82 bpm",
+                "weight": "56 kg",
+                "bmi": "20.9",
+                "temperature": "99.8\u00b0F"
+            }
+        ]
+    },
+    "ABHA011": {
+        "id": "ABHA011",
+        "name": "Aadhya Kumar",
+        "age": 71,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Amlodipine",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-06",
+                "status": "active"
+            },
+            {
+                "medicine": "Lisinopril",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-03",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA012": {
+        "id": "ABHA012",
+        "name": "Naira Singh",
+        "age": 47,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Aspirin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-14",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA013": {
+        "id": "ABHA013",
+        "name": "Myra Ahmed",
+        "age": 82,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Sertraline",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-22",
+                "status": "active"
+            },
+            {
+                "medicine": "Alprazolam",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-25",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA014": {
+        "id": "ABHA014",
+        "name": "Yash Joshi",
+        "age": 40,
+        "gender": "Male",
+        "medication_history": []
+    },
+    "ABHA015": {
+        "id": "ABHA015",
+        "name": "Kabir Sharma",
+        "age": 35,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Omeprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-09-04",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA016": {
+        "id": "ABHA016",
+        "name": "Rohan Joshi",
+        "age": 75,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Amoxicillin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-05",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA017": {
+        "id": "ABHA017",
+        "name": "Ira Malik",
+        "age": 32,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Amoxicillin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-11-18",
+                "status": "active"
+            },
+            {
+                "medicine": "Ibuprofen",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-04",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA018": {
+        "id": "ABHA018",
+        "name": "Aadhya Patel",
+        "age": 49,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Sertraline",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-03-19",
+                "status": "active"
+            },
+            {
+                "medicine": "Amlodipine",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-15",
+                "status": "active"
+            },
+            {
+                "medicine": "Ciprofloxacin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-02-14",
+                "status": "active"
+            },
+            {
+                "medicine": "Azithromycin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-12",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA019": {
+        "id": "ABHA019",
+        "name": "Myra Gupta",
+        "age": 80,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Warfarin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-05-25",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA020": {
+        "id": "ABHA020",
+        "name": "Fatima Gupta",
+        "age": 48,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Sitagliptin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-24",
+                "status": "active"
+            },
+            {
+                "medicine": "Omeprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-20",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA021": {
+        "id": "ABHA021",
+        "name": "Ishaan Mistri",
+        "age": 75,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Naproxen",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-18",
+                "status": "active"
+            },
+            {
+                "medicine": "Metformin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-03",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA022": {
+        "id": "ABHA022",
+        "name": "Riya Das",
+        "age": 45,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Montelukast",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-18",
+                "status": "active"
+            },
+            {
+                "medicine": "Omeprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-14",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA023": {
+        "id": "ABHA023",
+        "name": "Aarav Gupta",
+        "age": 42,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Sertraline",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-04-06",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA024": {
+        "id": "ABHA024",
+        "name": "Zara Ahmed",
+        "age": 83,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Pantoprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-25",
+                "status": "active"
+            },
+            {
+                "medicine": "Omeprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-05-12",
+                "status": "active"
+            },
+            {
+                "medicine": "Clopidogrel",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-26",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA025": {
+        "id": "ABHA025",
+        "name": "Vivaan Shah",
+        "age": 84,
+        "gender": "Male",
+        "medication_history": []
+    },
+    "ABHA026": {
+        "id": "ABHA026",
+        "name": "Naira Shah",
+        "age": 37,
+        "gender": "Female",
+        "medication_history": []
+    },
+    "ABHA027": {
+        "id": "ABHA027",
+        "name": "Vihaan Nair",
+        "age": 83,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Celecoxib",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-01-30",
+                "status": "active"
+            },
+            {
+                "medicine": "Methotrexate",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-10",
+                "status": "active"
+            },
+            {
+                "medicine": "Fluticasone",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-02-22",
+                "status": "active"
+            },
+            {
+                "medicine": "Montelukast",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-26",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA028": {
+        "id": "ABHA028",
+        "name": "Aditi Verma",
+        "age": 63,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Escitalopram",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-05-12",
+                "status": "active"
+            },
+            {
+                "medicine": "Alprazolam",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-05-09",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA029": {
+        "id": "ABHA029",
+        "name": "Yash Verma",
+        "age": 68,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Alprazolam",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-05-28",
+                "status": "active"
+            },
+            {
+                "medicine": "Ranitidine",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-21",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA030": {
+        "id": "ABHA030",
+        "name": "Yash Patel",
+        "age": 70,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Alprazolam",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-02",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA031": {
+        "id": "ABHA031",
+        "name": "Aarav Gupta",
+        "age": 28,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Pantoprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-05",
+                "status": "active"
+            },
+            {
+                "medicine": "Ibuprofen",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-02-19",
+                "status": "active"
+            },
+            {
+                "medicine": "Naproxen",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-01-31",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA032": {
+        "id": "ABHA032",
+        "name": "Om Patel",
+        "age": 83,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Sertraline",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-09-05",
+                "status": "active"
+            },
+            {
+                "medicine": "Escitalopram",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-03",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA033": {
+        "id": "ABHA033",
+        "name": "Kabir Das",
+        "age": 57,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Bisoprolol",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-24",
+                "status": "active"
+            },
+            {
+                "medicine": "Sertraline",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-13",
+                "status": "active"
+            },
+            {
+                "medicine": "Escitalopram",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-19",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA034": {
+        "id": "ABHA034",
+        "name": "Dhruv Verma",
+        "age": 68,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Ibuprofen",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-04-03",
+                "status": "active"
+            },
+            {
+                "medicine": "Escitalopram",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-03-30",
+                "status": "active"
+            },
+            {
+                "medicine": "Atorvastatin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-22",
+                "status": "active"
+            },
+            {
+                "medicine": "Aspirin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-11-23",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA035": {
+        "id": "ABHA035",
+        "name": "Zara Nair",
+        "age": 27,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Aspirin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-19",
+                "status": "active"
+            },
+            {
+                "medicine": "Bisoprolol",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-09-08",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA036": {
+        "id": "ABHA036",
+        "name": "Pari Patel",
+        "age": 36,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Pantoprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-11",
+                "status": "active"
+            },
+            {
+                "medicine": "Warfarin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-03-23",
+                "status": "active"
+            },
+            {
+                "medicine": "Bisoprolol",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-14",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA037": {
+        "id": "ABHA037",
+        "name": "Vihaan Das",
+        "age": 64,
+        "gender": "Male",
+        "medication_history": []
+    },
+    "ABHA038": {
+        "id": "ABHA038",
+        "name": "Naira Patel",
+        "age": 78,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Bisoprolol",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-03-25",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA039": {
+        "id": "ABHA039",
+        "name": "Rohan Shah",
+        "age": 66,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Hydrochlorothiazide",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-03-18",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA040": {
+        "id": "ABHA040",
+        "name": "Anya Kumar",
+        "age": 36,
+        "gender": "Female",
+        "medication_history": []
+    },
+    "ABHA041": {
+        "id": "ABHA041",
+        "name": "Zara Reddy",
+        "age": 77,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Alprazolam",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-17",
+                "status": "active"
+            },
+            {
+                "medicine": "Escitalopram",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-11",
+                "status": "active"
+            },
+            {
+                "medicine": "Montelukast",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-02-13",
+                "status": "active"
+            },
+            {
+                "medicine": "Albuterol",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-03",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA042": {
+        "id": "ABHA042",
+        "name": "Riya Ahmed",
+        "age": 22,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Lisinopril",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-31",
+                "status": "active"
+            },
+            {
+                "medicine": "Ranitidine",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-02-15",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA043": {
+        "id": "ABHA043",
+        "name": "Kiara Reddy",
+        "age": 38,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Sitagliptin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-05-20",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA044": {
+        "id": "ABHA044",
+        "name": "Aditi Khan",
+        "age": 49,
+        "gender": "Female",
+        "medication_history": []
+    },
+    "ABHA045": {
+        "id": "ABHA045",
+        "name": "Pari Khan",
+        "age": 24,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Lisinopril",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-02-10",
+                "status": "active"
+            },
+            {
+                "medicine": "Hydrochlorothiazide",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-13",
+                "status": "active"
+            },
+            {
+                "medicine": "Ranitidine",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-09-20",
+                "status": "active"
+            },
+            {
+                "medicine": "Pantoprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-12-02",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA046": {
+        "id": "ABHA046",
+        "name": "Muhammad Shah",
+        "age": 80,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Ranitidine",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-02-27",
+                "status": "active"
+            },
+            {
+                "medicine": "Pantoprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-20",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA047": {
+        "id": "ABHA047",
+        "name": "Aarav Das",
+        "age": 33,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Escitalopram",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-25",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA048": {
+        "id": "ABHA048",
+        "name": "Dhruv Nair",
+        "age": 65,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Sitagliptin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-05-28",
+                "status": "active"
+            },
+            {
+                "medicine": "Insulin Glargine",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-09-18",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA049": {
+        "id": "ABHA049",
+        "name": "Aditya Mistri",
+        "age": 36,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Ranitidine",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-06-16",
+                "status": "active"
+            },
+            {
+                "medicine": "Albuterol",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-10",
+                "status": "active"
+            },
+            {
+                "medicine": "Fluticasone",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-11-28",
+                "status": "active"
+            },
+            {
+                "medicine": "Warfarin",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-16",
+                "status": "active"
+            },
+            {
+                "medicine": "Clopidogrel",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-30",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA050": {
+        "id": "ABHA050",
+        "name": "Krishna Shah",
+        "age": 83,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Hydrochlorothiazide",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-08-19",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA051": {
+        "id": "ABHA051",
+        "name": "Ira Ahmed",
+        "age": 55,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Sertraline",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-04-25",
+                "status": "active"
+            },
+            {
+                "medicine": "Escitalopram",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-10-09",
+                "status": "active"
+            },
+            {
+                "medicine": "Celecoxib",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-05-18",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA052": {
+        "id": "ABHA052",
+        "name": "Saanvi Gupta",
+        "age": 35,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Alprazolam",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-09-26",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA053": {
+        "id": "ABHA053",
+        "name": "Muhammad Gupta",
+        "age": 64,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Naproxen",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-07-25",
+                "status": "active"
+            },
+            {
+                "medicine": "Pantoprazole",
+                "dosage": "Standard dose",
+                "frequency": "As prescribed",
+                "start_date": "2025-03-13",
+                "status": "active"
+            }
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+============================================================
+🔍 LLM Verification Test
+============================================================
+API Key present: True
+Model Name: gemini-flash-latest
+✅ Model initialized
+Sending request...
+✅ Response received: Hello! Yes, I am currently working and ready to assist you.
+
+What can I help you with today?

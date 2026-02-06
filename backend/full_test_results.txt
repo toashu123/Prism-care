@@ -1,0 +1,13 @@
+============================================================
+🧠 LLM Service Comprehensive Test
+============================================================
+✅ Service Available
+
+📋 Test 1: Patient Explanation
+Result: This is a serious interaction, so please do not take aspirin while you are on Warfarin unless your doctor specifically approves it.
+
+Both medicines are strong "blood thinners," meaning they slow down clotting. Taking them together makes your blood much too thin. This significantly increases your risk of serious or dangerous bleeding.
+
+If you accidentally take aspirin, watch your body carefully. Call us right away if you notice unusual bruising, nosebleeds that won't stop, or pink or red urine. Your safety is our priority.
+
+📋 Test 3: Unknown Interaction

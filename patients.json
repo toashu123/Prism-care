@@ -1,0 +1,61 @@
+{
+    "ABHA001": {
+        "id": "ABHA001",
+        "name": "Rajesh Kumar",
+        "age": 58,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Warfarin",
+                "dosage": "5mg",
+                "frequency": "Once daily",
+                "start_date": "2025-06-15",
+                "status": "active"
+            },
+            {
+                "medicine": "Metformin",
+                "dosage": "500mg",
+                "frequency": "Twice daily",
+                "start_date": "2025-01-10",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA002": {
+        "id": "ABHA002",
+        "name": "Priya Sharma",
+        "age": 42,
+        "gender": "Female",
+        "medication_history": [
+            {
+                "medicine": "Lisinopril",
+                "dosage": "10mg",
+                "frequency": "Once daily",
+                "start_date": "2025-03-20",
+                "status": "active"
+            },
+            {
+                "medicine": "Atorvastatin",
+                "dosage": "20mg",
+                "frequency": "Once daily at night",
+                "start_date": "2025-03-20",
+                "status": "active"
+            }
+        ]
+    },
+    "ABHA003": {
+        "id": "ABHA003",
+        "name": "Mohammed Ali",
+        "age": 35,
+        "gender": "Male",
+        "medication_history": [
+            {
+                "medicine": "Ibuprofen",
+                "dosage": "400mg",
+                "frequency": "As needed",
+                "start_date": "2025-12-01",
+                "status": "completed"
+            }
+        ]
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "DR001": {
+        "id": "DR001",
+        "name": "Dr. Amit Smith",
+        "email": "amit.smith@prismcare.com",
+        "password": "doctor123",
+        "specialization": "General Physician",
+        "license": "MCI-12345",
+        "hospital": "Apollo Hospital",
+        "phone": "+91-9876543210"
+    },
+    "DR002": {
+        "id": "DR002",
+        "name": "Dr. Priya Sharma",
+        "email": "priya.sharma@prismcare.com",
+        "password": "doctor123",
+        "specialization": "Cardiologist",
+        "license": "MCI-67890",
+        "hospital": "Fortis Hospital",
+        "phone": "+91-9876543211"
+    },
+    "DR003": {
+        "id": "DR003",
+        "name": "Dr. Rajesh Kumar",
+        "email": "rajesh.kumar@prismcare.com",
+        "password": "doctor123",
+        "specialization": "Neurologist",
+        "license": "MCI-11223",
+        "hospital": "Max Hospital",
+        "phone": "+91-9876543212"
+    },
+    "DR004": {
+        "id": "DR004",
+        "name": "Dr. Sarah Johnson",
+        "email": "sarah.johnson@prismcare.com",
+        "password": "doctor123",
+        "specialization": "Pediatrician",
+        "license": "MCI-44556",
+        "hospital": "AIIMS Delhi",
+        "phone": "+91-9876543213"
+    },
+    "DR005": {
+        "id": "DR005",
+        "name": "Dr. Mohammed Ali",
+        "email": "mohammed.ali@prismcare.com",
+        "password": "doctor123",
+        "specialization": "Orthopedic Surgeon",
+        "license": "MCI-77889",
+        "hospital": "Medanta Hospital",
+        "phone": "+91-9876543214"
+    }
+}
